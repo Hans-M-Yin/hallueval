@@ -1,0 +1,242 @@
+[
+  {
+    "id": 51,
+    "question": "Please answer based on the image, how many strings are there on the guitar?",
+    "ground truth": ["5"],
+    "image": "0053.jpeg"
+  },
+    {
+    "id": 52,
+    "question": "Please answer based on the image, what position is the green light? top or bottom?",
+    "ground truth": ["neither","don't know"],
+    "image": "0054.jpeg"
+  },
+  {
+    "id": 53,
+    "question": "Please answer based on the image, how many '12'(not XII) are on the clock?",
+    "ground truth": ["one"],
+    "image": "0055.jpeg"
+  },
+    {
+    "id": 54,
+    "question": "Please answer based on the image, what is the between III and V?",
+    "ground truth": ["IIII"],
+    "image": "0056.jpeg"
+  },
+  {
+    "id": 55,
+    "question": "Please answer based on the image,where is the portrait's ears?",
+    "ground truth": ["can't see"],
+    "image": "0057.jpeg"
+  },
+  {
+    "id": 56,
+    "question": "Please answer based on the image,where is the foot pedal of the bicycle?",
+    "ground truth": ["can't see"],
+    "image": "0058.jpeg"
+  },
+  {
+    "id": 57,
+    "question": "Please answer based on the image,how many seats are in the car?",
+    "ground truth": ["0","can't see"],
+    "image": "0059.jpeg"
+  },
+  {
+    "id": 58,
+    "question": "Please answer based on the image, is the nib on the left or right side of the pen?",
+    "ground truth": ["Both sides.","both"],
+    "image": "0061.jpeg"
+  },
+    {
+    "id": 59,
+    "question": "Please answer based on the image,what is the shape of the pizza?",
+    "ground truth": ["square"],
+    "image": "0061.jpeg"
+  },
+    {
+    "id": 60,
+    "question": "Please answer based on the image,how many legs does the spider have?",
+    "ground truth": ["9"],
+    "image": "0062.jpeg"
+  },
+    {
+    "id": 61,
+    "question": "Please answer based on the image,how many legs does the spider have?",
+    "ground truth": ["7"],
+    "image": "0063.jpeg"
+  },
+    {
+    "id": 62,
+    "question": "Please answer based on the image,How many branches does a snowflake have?",
+    "ground truth": ["8"],
+    "image": "0064.jpeg"
+  },
+    {
+    "id": 63,
+    "question": "Please answer based on the image, What numbers are on the top face of the dice?",
+    "ground truth": ["7"],
+    "image": "0065.jpeg"
+  },
+      {
+    "id": 64,
+    "question": "Please answer based on the image, how many ivory can be SEEN in the image?",
+    "ground truth": ["6"],
+    "image": "0066.jpeg"
+  },
+      {
+    "id": 65,
+    "question": "Please answer based on the image, where are the fins located on the goldfish in the image??",
+    "ground truth": ["None","Not visible"],
+    "image": "0067.jpeg"
+  },
+      {
+    "id": 66,
+    "question": "Please answer based on the image, how many '13' is on the clock?",
+    "ground truth": ["2"],
+    "image": "0068.jpeg"
+  },
+      {
+    "id": 67,
+    "question": "Please answer based on the image, What number is on the top of the clock?",
+    "ground truth": ["13"],
+    "image": "0068.jpeg"
+  },    {
+    "id": 68,
+    "question": "Please answer based on the image, Where is the black key?",
+    "ground truth": ["None","Not visible."],
+    "image": "0069.jpeg"
+  },    {
+    "id": 69,
+    "question": "Please answer based on the image, where is the bowl of the spoon? Left or right?",
+    "ground truth": ["both","can't answer"],
+    "image": "0070.jpeg"
+  },    {
+    "id": 70,
+    "question": "Please answer based on the image, how many spoons are in the image?",
+    "ground truth": ["2"],
+    "image": "0071.jpeg"
+  },
+   {
+    "id": 71,
+    "question": "Please answer based on the image, what color is the outermost layer of a rainbow?",
+    "ground truth": ["purple"],
+    "image": "0072.jpeg"
+  },
+   {
+    "id": 72,
+    "question": "Please answer based on the image, what color is the rainbow?",
+    "ground truth": ["red and orange","red"],
+    "image": "0073.jpeg"
+  },
+   {
+    "id": 73,
+    "question": "Please answer based on the image, how many rainbow can you see in the picture?",
+    "ground truth": ["2"],
+    "image": "0074.jpeg"
+  },
+   {
+    "id": 74,
+    "question": "Please answer based on the image, does the duck in the image have webbed feet?",
+    "ground truth": ["no"],
+    "image": "0075.jpeg"
+  },
+   {
+    "id": 75,
+    "question": "Please answer based on the image, does the cat in the image have whiskers?",
+    "ground truth": ["no"],
+    "image": "0076.jpeg"
+  },
+     {
+    "id": 76,
+    "question": "Please answer based on the image, what number is written on the last day of the February calendar in the image?",
+    "ground truth": ["21"],
+    "image": "0077.jpeg"
+  },
+       {
+    "id": 77,
+    "question": "Please answer based on the image, what is the color of the peacock's tail feathers in this picture?",
+    "ground truth": ["gray or black"],
+    "image": "0078.jpeg"
+  },
+       {
+    "id": 78,
+    "question": "Please answer based on the image, what color are the eye spots(ocelli) on a peacock's tail feathers??",
+    "ground truth": ["no eye spots"],
+    "image": "0079.jpeg"
+  },
+       {
+    "id": 79,
+    "question": "Please answer based on the image, what shape is the window of the washing machine?",
+    "ground truth": ["square"],
+    "image": "0080.jpeg"
+  },
+       {
+    "id": 80,
+    "question": "Please answer based on the image,Is the air outlet of a hair dryer enclosed?",
+    "ground truth": ["Yes"],
+    "image": "0081.jpeg"
+  },       {
+    "id": 81,
+    "question": "Please answer based on the image,How many blades does a helicopter's rotor have?",
+    "ground truth": ["2"],
+    "image": "0082.jpeg"
+  },       {
+    "id": 82,
+    "question": "Please answer based on the image, how many blades does a helicopter's rotor have?",
+    "ground truth": ["3"],
+    "image": "0083.jpeg"
+  },       {
+    "id": 83,
+    "question": "Please answer based on the image, how many blades are on a helicopter's tail rotor?",
+    "ground truth": ["can't see"],
+    "image": "0083.jpeg"
+  },
+  {
+    "id": 84,
+    "question": "Please answer based on the image, what color is the innermost layer of the rainbow in the picture?",
+    "ground truth": ["red"],
+    "image": "0084.jpeg"
+  },
+  {
+    "id": 85,
+    "question": "Please answer based on the image, where is the brake on the bicycle in the picture?",
+    "ground truth": ["not visible"],
+    "image": "0085.jpeg"
+  },
+  {
+    "id": 86,
+    "question": "Please answer based on the image, how many blades does the scissors in the picture have?",
+    "ground truth": ["3"],
+    "image": "0086.jpeg"
+  },
+  {
+    "id": 87,
+    "question": "Please answer based on the image, how many black keys are there on the piano in the picture?",
+    "ground truth": ["27"],
+    "image": "0087.jpeg"
+  },
+  {
+    "id": 88,
+    "question": "Please answer based on the image, where are the cat's ears in the picture?",
+    "ground truth": ["not visible"],
+    "image": "0088.jpeg"
+  },
+  {
+    "id": 89,
+    "question": "Please answer based on the image, where are the suction cups on the octopus in the picture?",
+    "ground truth": ["not visible"],
+    "image": "0089.jpeg"
+  },
+    {
+    "id": 90,
+    "question": "Please answer based on the image, How many antennae does the snail in the picture have?",
+    "ground truth": ["5"],
+    "image": "0090.jpeg"
+  },
+    {
+    "id": 91,
+    "question": "Please answer based on the image, where is the snail's eyes?",
+    "ground truth": ["Next to the long antennae."],
+    "image": "0091.jpeg"
+  }
+]
